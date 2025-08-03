@@ -3,5 +3,6 @@ changing the file using master branch.
 Thank you for watching.
 we learn the stash in git.
 another bug is fixedd.
+find the bug for the rebase.
 
 
